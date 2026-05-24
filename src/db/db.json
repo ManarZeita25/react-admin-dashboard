@@ -1,0 +1,424 @@
+{
+  "team": [
+    {
+      "id": "1",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john@example.com",
+      "age": 28,
+      "phone": "01012345678",
+      "role": "admin",
+      "address": "12 Nile Street",
+      "country": "Egypt",
+
+      "city": "Cairo",
+      "zipCode": "11511",
+      "registrationId": "REG-1001",
+      "salary": 12000
+    },
+    {
+      "id": "2",
+      "firstName": "Sara",
+      "lastName": "Ali",
+      "email": "sara@example.com",
+      "age": 25,
+      "phone": "01198765432",
+      "role": "manager",
+      "address": "45 Tahrir Square",
+      "country": "Egypt",
+      "city": "Giza",
+      "zipCode": "12511",
+      "registrationId": "REG-1002",
+      "salary": 15000
+    },
+    {
+      "id": "3",
+      "firstName": "Ahmed",
+      "lastName": "Hassan",
+      "email": "ahmed@example.com",
+      "age": 30,
+      "phone": "01234567890",
+      "role": "user",
+      "address": "78 Ramses Street",
+      "country": "Egypt",
+      "city": "Alexandria",
+      "zipCode": "21511",
+      "registrationId": "REG-1003",
+      "salary": 10000
+    },
+    {
+      "id": "4",
+      "firstName": "Mona",
+      "lastName": "Gamal",
+      "email": "mona@example.com",
+      "age": 22,
+      "phone": "01099988877",
+      "role": "user",
+      "address": "16 Garden City",
+      "country": "Egypt",
+      "city": "Cairo",
+      "zipCode": "11512",
+      "registrationId": "REG-1004",
+      "salary": 9000
+    },
+    {
+      "id": "5",
+      "firstName": "Omar",
+      "lastName": "Khaled",
+      "email": "omar.khaled@example.com",
+      "age": 27,
+      "phone": "01055544332",
+      "role": "manager",
+      "address": "22 Al Haram Road",
+      "country": "Egypt",
+      "city": "Giza",
+      "zipCode": "12655",
+      "registrationId": "REG-1005",
+      "salary": 16000
+    },
+    {
+      "id": "6",
+      "firstName": "Ali",
+      "lastName": "Youssef",
+      "email": "ali.youssef@example.com",
+      "age": 31,
+      "phone": "01011122334",
+      "role": "user",
+      "address": "5 Corniche Street",
+      "city": "Alexandria",
+      "country": "Egypt",
+      "zipCode": "21522",
+      "registrationId": "REG-1006",
+      "salary": 11000
+    },
+    {
+      "id": "7",
+      "firstName": "Nour",
+      "lastName": "Ahmed",
+      "email": "nour.ahmed@example.com",
+      "age": 24,
+      "phone": "01122233445",
+      "role": "user",
+      "address": "8 Abbas El Akkad",
+      "city": "Nasr City",
+      "country": "Egypt",
+      "zipCode": "11765",
+      "registrationId": "REG-1007",
+      "salary": 9500
+    },
+    {
+      "id": "8",
+      "firstName": "Hassan",
+      "lastName": "Ali",
+      "email": "hassan.ali@example.com",
+      "age": 29,
+      "phone": "01233344556",
+      "role": "manager",
+      "address": "90 Salah Salem",
+      "city": "Cairo",
+      "country": "Egypt",
+      "zipCode": "11513",
+      "registrationId": "REG-1008",
+      "salary": 17000
+    },
+    {
+      "id": "9",
+      "firstName": "Dina",
+      "lastName": "Tarek",
+      "email": "dina.tarek@example.com",
+      "age": 26,
+      "phone": "01044455667",
+      "role": "user",
+      "address": "14 El Geish Road",
+      "city": "Mansoura",
+      "country": "Egypt",
+      "zipCode": "35511",
+      "registrationId": "REG-1009",
+      "salary": 10500
+    },
+    {
+      "id": "10",
+      "firstName": "Kareem",
+      "lastName": "Samir",
+      "email": "kareem.samir@example.com",
+      "age": 32,
+      "phone": "01155566778",
+      "role": "admin",
+      "address": "50 Lebanon Square",
+      "city": "Giza",
+      "country": "Egypt",
+      "zipCode": "12612",
+      "registrationId": "REG-1010",
+      "salary": 20000
+    },
+    {
+      "id": "11",
+      "firstName": "Ali",
+      "lastName": "Hassan",
+      "email": "ali@gmail.com",
+      "phone": "",
+      "address": "",
+      "city": "Cairo",
+      "country": "Egypt",
+      "role": "user",
+      "salary": 8000
+    },
+    {
+      "id": "12",
+      "firstName": "Manar",
+      "lastName": "Hassan",
+      "email": "manar@gmail.com",
+      "phone": "",
+      "address": "",
+      "city": "Cairo",
+      "country": "Egypt",
+      "role": "user",
+      "salary": 8500
+    }
+  ],
+
+  "users": [
+    { "id": 1, "name": "Ahmed Ali", "city": "Cairo", "age": 25 },
+    { "id": 2, "name": "Sara Mohamed", "city": "Giza", "age": 28 },
+    { "id": 3, "name": "Omar Hassan", "city": "Alexandria", "age": 32 }
+  ],
+
+  "emails": [
+    { "id": 1, "sent": 1200, "failed": 80, "month": "Jan" },
+    { "id": 2, "sent": 1800, "failed": 120, "month": "Feb" },
+    { "id": 3, "sent": 1400, "failed": 90, "month": "Mar" },
+    { "id": 4, "sent": 2200, "failed": 150, "month": "Apr" }
+  ],
+
+  "sales": [
+    {
+      "id": 1,
+      "revenue": 5000,
+      "refund": 300,
+      "month": "Jan"
+    },
+    {
+      "id": 2,
+      "revenue": 7000,
+      "refund": 500,
+      "month": "Feb"
+    },
+    {
+      "id": 3,
+      "revenue": 6500,
+      "refund": 450,
+      "month": "Mar"
+    },
+    {
+      "id": 4,
+      "revenue": 9000,
+      "refund": 700,
+      "month": "Apr"
+    }
+  ],
+
+  "traffic": [
+    { "id": 1, "visits": 12000, "bounce": 1200, "month": "Jan" },
+    { "id": 2, "visits": 15000, "bounce": 1500, "month": "Feb" },
+    { "id": 3, "visits": 18000, "bounce": 1800, "month": "Mar" },
+    { "id": 4, "visits": 22000, "bounce": 2200, "month": "Apr" }
+  ],
+
+  "products": [
+    { "id": 1, "name": "Laptop", "price": 1200, "stock": 10 },
+    { "id": 2, "name": "Phone", "price": 800, "stock": 25 },
+    { "id": 3, "name": "Headphones", "price": 150, "stock": 50 }
+  ],
+
+  "invoices": [
+    {
+      "id": 1,
+      "customer": "Ahmed Ali",
+      "date": "2026-05-10",
+      "amount": 250,
+      "status": "paid"
+    },
+    {
+      "id": 2,
+      "customer": "Sara Mohamed",
+      "date": "2026-05-12",
+      "amount": 420,
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "customer": "Omar Hassan",
+      "date": "2026-05-15",
+      "amount": 180,
+      "status": "overdue"
+    },
+    {
+      "id": 4,
+      "customer": "Mona Ahmed",
+      "date": "2026-05-16",
+      "amount": 760,
+      "status": "paid"
+    },
+    {
+      "id": 5,
+      "customer": "Khaled Mostafa",
+      "date": "2026-05-17",
+      "amount": 320,
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "customer": "Nour Ali",
+      "date": "2026-05-18",
+      "amount": 150,
+      "status": "paid"
+    },
+    {
+      "id": 7,
+      "customer": "Youssef Tarek",
+      "date": "2026-05-19",
+      "amount": 980,
+      "status": "overdue"
+    },
+    {
+      "id": 8,
+      "customer": "Heba Mahmoud",
+      "date": "2026-05-20",
+      "amount": 410,
+      "status": "pending"
+    },
+    {
+      "id": 9,
+      "customer": "Ali Sherif",
+      "date": "2026-05-21",
+      "amount": 600,
+      "status": "paid"
+    },
+    {
+      "id": 10,
+      "customer": "Dina Saad",
+      "date": "2026-05-22",
+      "amount": 275,
+      "status": "pending"
+    }
+  ],
+  "revenue": [
+    {
+      "month": "Jan",
+      "norway": 420,
+      "us": 240,
+      "france": 300,
+      "japan": 180
+    },
+    {
+      "month": "Feb",
+      "norway": 380,
+      "us": 290,
+      "france": 280,
+      "japan": 220
+    },
+    {
+      "month": "Mar",
+      "norway": 500,
+      "us": 350,
+      "france": 320,
+      "japan": 260
+    },
+    {
+      "month": "Apr",
+      "norway": 620,
+      "us": 400,
+      "france": 360,
+      "japan": 300
+    },
+    {
+      "month": "May",
+      "norway": 700,
+      "us": 480,
+      "france": 420,
+      "japan": 340
+    },
+    {
+      "month": "Jun",
+      "norway": 820,
+      "us": 530,
+      "france": 470,
+      "japan": 390
+    },
+    {
+      "month": "Jul",
+      "norway": 760,
+      "us": 490,
+      "france": 450,
+      "japan": 360
+    },
+    {
+      "month": "Aug",
+      "norway": 680,
+      "us": 460,
+      "france": 410,
+      "japan": 330
+    },
+    {
+      "month": "Sep",
+      "norway": 740,
+      "us": 510,
+      "france": 480,
+      "japan": 390
+    },
+    {
+      "month": "Oct",
+      "norway": 860,
+      "us": 620,
+      "france": 530,
+      "japan": 430
+    },
+    {
+      "month": "Nov",
+      "norway": 900,
+      "us": 670,
+      "france": 580,
+      "japan": 470
+    },
+    {
+      "month": "Dec",
+      "norway": 980,
+      "us": 720,
+      "france": 640,
+      "japan": 520
+    }
+  ],
+  "transactions": [
+    {
+      "id": "01e4dsaewf",
+      "user": "johndoe",
+      "date": "2021-09-01",
+      "amount": 43.91
+    },
+    {
+      "id": "0315dsaae",
+      "user": "jackdower",
+      "date": "2022-04-01",
+      "amount": 133.45
+    },
+    {
+      "id": "01e4dsaef",
+      "user": "aberdohnny",
+      "date": "2021-09-01",
+      "amount": 43.95
+    },
+    {
+      "id": "51034szvfew",
+      "user": "goodmanave",
+      "date": "2022-11-05",
+      "amount": 200.95
+    }
+  ],
+
+  "dashboard": {
+    "totalUsers": 1250,
+    "totalSales": 45000,
+    "totalEmails": 8200,
+    "totalTraffic": 67000
+  }
+}
